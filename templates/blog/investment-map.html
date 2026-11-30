@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   {% if lang == 'ru' %}
   <title>Карта трансграничных инвестиций 2026 — Африка · Ближний Восток · Азия | kotana.com.ru</title>
-  <meta name="description" content="Интерактивная карта рисков и возможностей для Африки, Ближнего Востока и Азии. Изучите отраслевые профили, макрориски и инвестиционный потенциал по регионам и странам. Аналитика КОТАНА 2026." />
+  <meta name="description" content="Интерактивная карта рисков и возможностей для Африки, Ближнего Востока, Азии и стран БРИКС+. Изучите отраслевые профили, макрориски и инвестиционный потенциал по регионам и странам. Аналитика КОТАНА 2026." />
   {% else %}
   <title>Cross-Border Investment Map 2026 — Africa · Middle East · Asia | kotana.com.ru</title>
-  <meta name="description" content="Interactive risk-opportunity map across Africa, the Middle East and Asia. Explore sectoral profiles, macro risk and investment potential by region and country. KOTANA Analytics 2026." />
+  <meta name="description" content="Interactive risk-opportunity map across Africa, the Middle East, Asia and BRICS+ economies. Explore sectoral profiles, macro risk and investment potential by region and country. KOTANA Analytics 2026." />
   {% endif %}
   <meta property="og:title" content="Cross-Border Investment Map 2026 — Africa · Middle East · Asia" />
-  <meta property="og:description" content="Interactive risk-opportunity matrix across Africa, the Middle East and Asia. Macro risk, investment potential, key sectors and country profiles. KOTANA Analytics." />
+  <meta property="og:description" content="Interactive risk-opportunity matrix across Africa, the Middle East, Asia and BRICS+ economies. Macro risk, investment potential, key sectors and country profiles. KOTANA Analytics." />
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://kotana.com.ru/investment-map" />
@@ -259,6 +259,9 @@
     .region-badge.africa      { background: var(--accent-light); color: var(--accent); }
     .region-badge.middle-east { background: #f5ecd4; color: var(--gold); }
     .region-badge.asia        { background: #d4e6f2; color: #1a5070; }
+    .region-badge.latin-america { background: #e4dcf0; color: #4a3270; }
+    .region-badge.eurasia     { background: #e6e2da; color: #4a4438; }
+    .region-badge.brics       { background: var(--ink); color: #e0c050; }
     .quadrant-badge {
       font-family: 'IBM Plex Mono', monospace; font-size: .62rem;
       letter-spacing: .12em; text-transform: uppercase;
@@ -450,12 +453,12 @@
     {% if lang == 'ru' %}
     <div class="hero-tag">Интерактивная аналитика · Трансграничные инвестиции · 2026</div>
     <h1>Международный инвестиционный <em>ландшафт</em> 2026</h1>
-    <p class="hero-lead">Матрица риска и возможностей для Африки, Ближнего Востока и Азии — трёх коридоров, на которых сфокусирована трансграничная практика КОТАНА. Наведите курсор или нажмите на выделенную страну для детального профиля.</p>
+    <p class="hero-lead">Матрица риска и возможностей для Африки, Ближнего Востока и Азии — трёх коридоров, на которых сфокусирована трансграничная практика КОТАНА, а также все члены и партнёры БРИКС+. Наведите курсор или нажмите на выделенную страну для детального профиля.</p>
     <p class="hero-note">Оценки отражают публичные макроиндикаторы: индекс политической стабильности Всемирного банка, данные ЮНКТАД по ПИИ, прогнозы МВФ, суверенные рейтинги, страновой риск EIU. Не является инвестиционной рекомендацией.</p>
     {% else %}
     <div class="hero-tag">Interactive Analytics · Cross-Border · 2026</div>
     <h1>Cross-Border Investment <em>Landscape</em> 2026</h1>
-    <p class="hero-lead">A risk-opportunity matrix across Africa, the Middle East and Asia — the three corridors at the core of KOTANA's cross-border advisory practice. Hover or click any highlighted country to explore its profile.</p>
+    <p class="hero-lead">A risk-opportunity matrix across Africa, the Middle East and Asia — the three corridors at the core of KOTANA's cross-border advisory practice, plus every BRICS+ member and partner country. Hover or click any highlighted country to explore its profile.</p>
     <p class="hero-note">Scores reflect publicly available macro indicators: World Bank Political Stability Index, UNCTAD FDI data, IMF WEO, sovereign ratings, EIU Country Risk. Not investment advice.</p>
     {% endif %}
   </div>
@@ -469,11 +472,17 @@
     <button class="filter-btn" data-region="Africa">Африка</button>
     <button class="filter-btn" data-region="Middle East">Ближний Восток</button>
     <button class="filter-btn" data-region="Asia">Азия</button>
+    <button class="filter-btn" data-region="Latin America">Латинская Америка</button>
+    <button class="filter-btn" data-region="Eurasia">Евразия</button>
+    <button class="filter-btn" data-region="BRICS+">БРИКС+</button>
     {% else %}
     <button class="filter-btn active" data-region="all">All Regions</button>
     <button class="filter-btn" data-region="Africa">Africa</button>
     <button class="filter-btn" data-region="Middle East">Middle East</button>
     <button class="filter-btn" data-region="Asia">Asia</button>
+    <button class="filter-btn" data-region="Latin America">Latin America</button>
+    <button class="filter-btn" data-region="Eurasia">Eurasia</button>
+    <button class="filter-btn" data-region="BRICS+">BRICS+</button>
     {% endif %}
     <div class="filter-sep"></div>
     <select class="sector-select" id="sector-select">
@@ -546,6 +555,7 @@
         <div class="detail-name" id="dc-name"></div>
         <div class="detail-badges">
           <span class="region-badge"   id="dc-region-badge"></span>
+          <span class="region-badge brics" id="dc-brics-badge"></span>
           <span class="quadrant-badge" id="dc-quadrant-badge"></span>
         </div>
       </div>
@@ -1246,7 +1256,49 @@ const REGIONS_DATA = [
     sectors: ["Manufacturing", "Renewable Energy", "Technology", "Agribusiness"],
     summary: "One of Asia's most consistent FDI destinations over the past decade. Supply chain diversification from China is sustaining investment inflows into electronics, semiconductors and textiles, while domestic consumption growth and a renewable energy build-out create parallel opportunity."
   },
+
+  /* ══════════════════════════════════════════════════════
+     LATIN AMERICA  (BRICS+ members and partners)
+  ══════════════════════════════════════════════════════ */
+  {
+    id: 76, country: "Brazil", region: "Latin America",
+    riskScore: 4, potentialScore: 8,
+    sectors: ["Agribusiness", "Energy", "Mining", "Renewable Energy", "Infrastructure", "Financial Services"],
+    summary: "BRICS founding member and Latin America's largest economy, with world-scale agribusiness, pre-salt offshore oil and iron ore exports. Deep domestic capital markets, an active concession and PPP programme and one of the world's cleanest power grids underpin the thesis; fiscal trajectory, high real interest rates and BRL volatility are the main macro overlays."
+  },
+  {
+    id: 68, country: "Bolivia", region: "Latin America",
+    riskScore: 7, potentialScore: 6,
+    sectors: ["Critical Minerals", "Energy", "Mining", "Agriculture"],
+    summary: "BRICS partner country holding some of the world's largest lithium resources in the Uyuni salt flats, with Russian and Chinese consortia already contracted for extraction. Declining gas output, acute FX and fuel shortages and a change of government after two decades of MAS rule make 2026 a period of policy reset; resource nationalism and contract stability are the key execution risks."
+  },
+  {
+    id: 192, country: "Cuba", region: "Latin America",
+    riskScore: 8, potentialScore: 4,
+    sectors: ["Tourism", "Mining", "Energy", "Agribusiness"],
+    summary: "BRICS partner country with nickel and cobalt reserves, an established tourism base and the Mariel special development zone. A severe energy and currency crisis, recurrent grid failures and the US embargo — including extraterritorial Helms-Burton exposure — confine investment to state-to-state and joint-venture structures with tightly ring-fenced risk."
+  },
+
+  /* ══════════════════════════════════════════════════════
+     EURASIA  (BRICS+ partners)
+  ══════════════════════════════════════════════════════ */
+  {
+    id: 112, country: "Belarus", region: "Eurasia",
+    riskScore: 7, potentialScore: 5,
+    sectors: ["Manufacturing", "Agribusiness", "Logistics", "Technology"],
+    summary: "BRICS partner country and Russia's Union State partner, fully integrated into the EAEU market. Potash, machinery, food processing and a sizeable IT sector are the core assets; the Great Stone industrial park offers tax incentives for Chinese and Russian capital. Comprehensive Western sanctions, EU transit restrictions and political concentration limit access for most non-Eurasian investors."
+  },
 ];
+
+// BRICS+ status by ISO numeric id (Russia excluded — home market).
+// Members: Brazil, India, China, South Africa, Egypt, Ethiopia, Iran, UAE, Indonesia.
+// Partners (2025): Belarus, Bolivia, Kazakhstan, Cuba, Malaysia, Nigeria, Thailand, Uganda, Uzbekistan, Vietnam.
+const BRICS_STATUS = new Map([
+  [76, "member"], [356, "member"], [156, "member"], [710, "member"], [818, "member"],
+  [231, "member"], [364, "member"], [784, "member"], [360, "member"],
+  [112, "partner"], [68, "partner"], [398, "partner"], [192, "partner"], [458, "partner"],
+  [566, "partner"], [764, "partner"], [800, "partner"], [860, "partner"], [704, "partner"],
+]);
 
 // ═══════════════════════════════════════════════════════════
 // RUSSIAN TRANSLATIONS — display-only lookups. Underlying English
@@ -1257,6 +1309,8 @@ const REGION_NAMES_RU = {
   "Africa": "Африка",
   "Middle East": "Ближний Восток",
   "Asia": "Азия",
+  "Latin America": "Латинская Америка",
+  "Eurasia": "Евразия",
 };
 
 const SECTOR_NAMES_RU = {
@@ -1330,6 +1384,8 @@ const COUNTRY_NAMES_RU = {
   "Sri Lanka": "Шри-Ланка", "Tajikistan": "Таджикистан", "Thailand": "Таиланд",
   "Timor-Leste": "Восточный Тимор", "Turkmenistan": "Туркменистан", "Uzbekistan": "Узбекистан",
   "Vietnam": "Вьетнам",
+  // Latin America / Eurasia
+  "Brazil": "Бразилия", "Bolivia": "Боливия", "Cuba": "Куба", "Belarus": "Беларусь",
 };
 
 const SUMMARY_RU = {
@@ -1438,6 +1494,12 @@ const SUMMARY_RU = {
   795: "Четвёртые по величине в мире запасы природного газа, полностью контролируемые авторитарным государством. Трубопроводный проект TAPI трансформировал бы экспортные возможности; в настоящее время продажи энергоресурсов практически полностью приходятся на Китай. Практически непроницаемая инвестиционная среда для неэнергетического и некитайского капитала.",
   860: "Наиболее активная в проведении реформ экономика Центральной Азии при президенте Мирзиёеве, с подлинной либерализацией правил ПИИ, конвертируемости валюты и приватизации. Золото, уран и критически важные минералы формируют ресурсную базу; растущий потребительский рынок в 37 миллионов человек и молодое население поддерживают долгосрочный тезис.",
   704: "Одно из наиболее стабильных направлений для ПИИ в Азии за последнее десятилетие. Диверсификация цепочек поставок от Китая поддерживает приток инвестиций в электронику, полупроводники и текстиль, а рост внутреннего потребления и наращивание возобновляемой энергетики создают параллельные возможности.",
+  // Latin America
+  76: "Член-основатель БРИКС и крупнейшая экономика Латинской Америки с агробизнесом мирового масштаба, шельфовой нефтью подсолевого слоя и экспортом железной руды. Развитые внутренние рынки капитала, активная программа концессий и ГЧП и одна из самых «чистых» энергосистем в мире формируют инвестиционный кейс; траектория бюджета, высокие реальные ставки и волатильность реала — основные макрофакторы риска.",
+  68: "Страна-партнёр БРИКС, располагающая одними из крупнейших в мире ресурсов лития в солончаке Уюни, где контракты на добычу уже заключены с российским и китайским консорциумами. Падение добычи газа, острый дефицит валюты и топлива и смена власти после двух десятилетий правления MAS делают 2026 год периодом перезагрузки политики; ресурсный национализм и стабильность контрактов — ключевые риски исполнения.",
+  192: "Страна-партнёр БРИКС с запасами никеля и кобальта, сложившейся туристической базой и особой зоной развития Мариэль. Тяжёлый энергетический и валютный кризис, регулярные сбои энергосистемы и эмбарго США — включая экстерриториальные риски закона Хелмса–Бёртона — ограничивают инвестиции межгосударственными механизмами и совместными предприятиями с жёстко изолированным риском.",
+  // Eurasia
+  112: "Страна-партнёр БРИКС и участник Союзного государства с Россией, полностью интегрированная в рынок ЕАЭС. Калийные удобрения, машиностроение, пищевая промышленность и крупный ИТ-сектор — ключевые активы; индустриальный парк «Великий камень» предлагает налоговые льготы для китайского и российского капитала. Всеобъемлющие западные санкции, ограничения транзита через ЕС и концентрация власти сужают доступ для большинства инвесторов за пределами Евразии.",
 };
 
 function summaryText(cd) { return LANG === 'ru' ? (SUMMARY_RU[cd.id] || cd.summary) : cd.summary; }
@@ -1487,6 +1549,20 @@ function quadrant(d) {
 }
 
 function regionSlug(r) { return r.toLowerCase().replace(/\s+/g, "-"); }
+
+// "BRICS+" is a cross-regional filter; everything else matches on cd.region
+function regionMatches(cd) {
+  if (activeFilter === "all") return true;
+  if (activeFilter === "BRICS+") return BRICS_STATUS.has(cd.id);
+  return cd.region === activeFilter;
+}
+
+function bricsLabel(cd) {
+  const s = BRICS_STATUS.get(cd.id);
+  if (!s) return "";
+  if (LANG === 'ru') return s === "member" ? "Член БРИКС" : "Партнёр БРИКС";
+  return s === "member" ? "BRICS member" : "BRICS partner";
+}
 
 // ═══════════════════════════════════════════════════════════
 // D3 MAP
@@ -1592,7 +1668,8 @@ function positionTooltip(event) {
 function renderTooltip(cd) {
   const q = quadrant(cd);
   document.getElementById("tt-name").textContent   = countryName(cd);
-  document.getElementById("tt-region").textContent = regionName(cd.region);
+  document.getElementById("tt-region").textContent =
+    [regionName(cd.region), bricsLabel(cd)].filter(Boolean).join(" · ");
   document.getElementById("tt-risk").textContent   = cd.riskScore;
   document.getElementById("tt-pot").textContent    = cd.potentialScore;
   const badge = document.getElementById("tt-badge");
@@ -1620,6 +1697,10 @@ function renderDetailCard(cd) {
   const rb = document.getElementById("dc-region-badge");
   rb.textContent = regionName(cd.region);
   rb.className   = `region-badge ${regionSlug(cd.region)}`;
+
+  const bb = document.getElementById("dc-brics-badge");
+  bb.textContent   = bricsLabel(cd);
+  bb.style.display = BRICS_STATUS.has(cd.id) ? "" : "none";
 
   const qb = document.getElementById("dc-quadrant-badge");
   qb.textContent = Q[q].label;
@@ -1656,7 +1737,7 @@ function applyFilters() {
   countriesG.selectAll(".country.clickable").classed("dimmed", d => {
     const cd = byId.get(+d.id);
     if (!cd) return false;
-    const regionOk = activeFilter === "all" || cd.region === activeFilter;
+    const regionOk = regionMatches(cd);
     const sectorOk = activeSector === "all" || cd.sectors.includes(activeSector);
     return !regionOk || !sectorOk;
   });
@@ -1664,7 +1745,7 @@ function applyFilters() {
   document.querySelectorAll(".cc").forEach(card => {
     const cd = byId.get(+card.dataset.id);
     if (!cd) { card.classList.add("hidden"); return; }
-    const regionOk = activeFilter === "all" || cd.region === activeFilter;
+    const regionOk = regionMatches(cd);
     const sectorOk = activeSector === "all" || cd.sectors.includes(activeSector);
     card.classList.toggle("hidden", !regionOk || !sectorOk);
   });
@@ -1699,7 +1780,7 @@ document.getElementById("sector-select").addEventListener("change", e => {
 // COUNTRY GRID
 // ═══════════════════════════════════════════════════════════
 (function buildGrid() {
-  const order = { "Africa": 0, "Middle East": 1, "Asia": 2 };
+  const order = { "Africa": 0, "Middle East": 1, "Asia": 2, "Latin America": 3, "Eurasia": 4 };
   const sorted = [...REGIONS_DATA].sort((a, b) =>
     order[a.region] - order[b.region] || b.potentialScore - a.potentialScore
   );
