@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Экспортная выручка России — 2026: нефтяные качели и ненефтегазовый фундамент | kotana.com.ru</title>
+  <meta name="description" content="Экспортная выручка России в 2026 году: экспорт $346,5 млрд за 9 месяцев (+13,7%), ненефтегазовый экспорт по отраслям — АПК, металлы, удобрения, машиностроение, лес, уголь. Нефть, газ, рубль и сценарии на 2027 год. Аналитика КОТАНА." />
+  <meta property="og:title" content="Экспортная выручка России — 2026: нефтяные качели и ненефтегазовый фундамент" />
+  <meta property="og:description" content="Нефтяная выручка России в 2026 году колебалась вдвое, а ненефтегазовый экспорт — агро, металлы, удобрения — рос ровно. Разбивка по отраслям и продуктам." />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://kotana.com.ru/blog/russia-export-revenue-2026" />
+  <meta property="og:site_name" content="kotana.com.ru" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Экспортная выручка России — 2026: нефтяные качели и ненефтегазовый фундамент" />
+  <meta name="twitter:description" content="Экспорт +13,7% за 9 месяцев, несырьевой экспорт $123,5 млрд, разбивка по отраслям. Аналитика КОТАНА." />
+  <link rel="canonical" href="https://kotana.com.ru/blog/russia-export-revenue-2026" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink:    #0f1117;
+      --paper:  #f7f4ef;
+      --cream:  #ede9e0;
+      --accent: #3a3a3a;
+      --accent-light: #e8e4dc;
+      --gold:   #7a6830;
+      --green:  #1a7a3c;
+      --red:    #c0392b;
+      --muted:  #7a7060;
+      --rule:   #d4cfc5;
+      --col:    clamp(320px, 66ch, 720px);
+    }
+    html { font-size: 17px; scroll-behavior: smooth; }
+    body {
+      background: var(--paper); color: var(--ink);
+      font-family: 'IBM Plex Sans', sans-serif;
+      line-height: 1.75; -webkit-font-smoothing: antialiased;
+    }
+
+    .masthead {
+      background: var(--ink); padding: 14px 40px;
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .75rem; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .masthead-logo { font-size: 1rem; font-weight: 500; color: #fff; }
+    .masthead-meta { color: #666; }
+
+    .hero {
+      background: var(--accent); color: var(--paper);
+      padding: 80px 40px 72px; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '$';
+      position: absolute; right: -10px; top: 50%; transform: translateY(-50%);
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(130px, 22vw, 300px); font-weight: 900;
+      color: rgba(255,255,255,.05); letter-spacing: -.04em; line-height: 1; pointer-events: none;
+    }
+    .hero-inner { max-width: var(--col); margin: 0 auto; position: relative; }
+    .hero-tag {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,.3); color: rgba(255,255,255,.75);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .72rem; letter-spacing: .15em; text-transform: uppercase;
+      padding: 4px 12px; margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700;
+      line-height: 1.18; letter-spacing: -.02em; margin-bottom: 24px; max-width: 22ch;
+    }
+    .hero h1 em { font-style: italic; color: #c4b078; }
+    .hero-lead {
+      font-size: 1.08rem; color: rgba(255,255,255,.72);
+      max-width: 54ch; line-height: 1.65; margin-bottom: 40px;
+    }
+    .hero-byline {
+      display: flex; align-items: center; gap: 16px;
+      font-size: .8rem; color: rgba(255,255,255,.4);
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    .hero-byline span { color: rgba(255,255,255,.25); }
+    .hero-byline strong { color: rgba(255,255,255,.65); font-weight: 500; }
+
+    .stats-bar { background: var(--ink); padding: 0 40px; }
+    .stats-inner {
+      max-width: calc(var(--col) + 200px); margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3,1fr);
+    }
+    .stat-item {
+      padding: 24px 32px; border-right: 1px solid rgba(255,255,255,.07); color: #fff;
+    }
+    .stat-item:first-child { padding-left: 0; }
+    .stat-item:last-child  { border-right: none; }
+    .stat-number {
+      font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700;
+      display: block; line-height: 1; color: #c4b078;
+    }
+    .stat-label {
+      font-size: .75rem; text-transform: uppercase;
+      letter-spacing: .1em; opacity: .45; margin-top: 4px;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .article-wrap { padding: 72px 40px; }
+    .article-inner { max-width: var(--col); margin: 0 auto; }
+
+    .article-inner > p:first-of-type::first-letter {
+      font-family: 'Playfair Display', serif; font-size: 4.5em; font-weight: 900;
+      float: left; line-height: .78; margin-right: 8px; margin-top: 6px; color: var(--accent);
+    }
+    p { margin-bottom: 1.5rem; }
+
+    h2 {
+      font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 700;
+      letter-spacing: -.02em; line-height: 1.25; margin: 3rem 0 1.1rem;
+    }
+    h2::before { content: ''; display: block; width: 32px; height: 3px; background: var(--accent); margin-bottom: 16px; }
+
+    h3 {
+      font-family: 'IBM Plex Sans', sans-serif; font-size: 1.05rem; font-weight: 600;
+      margin: 2rem 0 .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold);
+    }
+
+    blockquote {
+      border-left: 3px solid var(--accent); margin: 2.5rem 0; padding: 20px 0 20px 32px;
+    }
+    blockquote p {
+      font-family: 'Playfair Display', serif; font-size: 1.35rem; font-style: italic;
+      line-height: 1.5; color: var(--ink); margin: 0 0 8px;
+    }
+    blockquote cite {
+      font-family: 'IBM Plex Mono', monospace; font-size: .72rem;
+      text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-style: normal;
+    }
+
+    .highlight { background: var(--accent-light); padding: 0 4px; font-weight: 500; }
+
+    /* Scenario grid */
+    .scenario-grid {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 2.5rem 0;
+    }
+    .sc-card { background: var(--paper); padding: 24px 20px; }
+    .sc-label {
+      font-family: 'IBM Plex Mono', monospace; font-size: .65rem;
+      text-transform: uppercase; letter-spacing: .15em; color: var(--muted); margin-bottom: 10px;
+    }
+    .sc-value { font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 700; line-height: 1; margin-bottom: 6px; }
+    .sc-value.base { color: var(--gold); }
+    .sc-value.bull { color: var(--green); }
+    .sc-value.bear { color: var(--red); }
+    .sc-title { font-size: .88rem; font-weight: 600; margin-bottom: 4px; }
+    .sc-source { font-family: 'IBM Plex Mono', monospace; font-size: .63rem; color: var(--muted); margin-bottom: 4px; }
+    .sc-desc { font-size: .8rem; color: var(--muted); line-height: 1.5; margin-top: 8px; }
+
+    /* Cards grid */
+    .instr-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 2.5rem 0;
+    }
+    .instr-card { background: var(--paper); padding: 24px; }
+    .instr-icon { font-size: 1.3rem; margin-bottom: 8px; display: block; }
+    .instr-type {
+      font-family: 'IBM Plex Mono', monospace; font-size: .65rem;
+      text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-bottom: 6px;
+    }
+    .instr-name { font-weight: 700; font-size: .97rem; margin-bottom: 4px; }
+    .instr-yield {
+      font-family: 'Playfair Display', serif; font-weight: 700;
+      color: var(--accent); font-size: 1.15rem; margin-bottom: 4px;
+    }
+    .instr-label {
+      display: inline-block; font-family: 'IBM Plex Mono', monospace;
+      font-size: .6rem; text-transform: uppercase; letter-spacing: .1em;
+      padding: 3px 8px; border-radius: 2px; margin-bottom: 8px;
+    }
+    .instr-label.hot  { background: var(--accent-light); color: var(--accent); }
+    .instr-label.warm { background: #f5ecd4; color: var(--gold); }
+    .instr-label.risk { background: #fde8e0; color: var(--red); }
+    .instr-label.ok   { background: #d0ead8; color: var(--green); }
+    .instr-desc { font-size: .8rem; color: var(--muted); line-height: 1.55; }
+
+    /* Data card */
+    .data-card {
+      background: var(--cream); border: 1px solid var(--rule); padding: 28px 32px; margin: 2.5rem 0;
+    }
+    .data-card h4 {
+      font-family: 'IBM Plex Mono', monospace; font-size: .7rem;
+      text-transform: uppercase; letter-spacing: .15em; color: var(--muted); margin-bottom: 20px;
+    }
+    .data-rows { display: flex; flex-direction: column; gap: 12px; }
+    .data-row { display: flex; align-items: center; gap: 16px; }
+    .data-row-label { font-size: .85rem; color: var(--muted); width: 220px; flex-shrink: 0; }
+    .data-row-bar-wrap { flex: 1; height: 6px; background: var(--rule); position: relative; }
+    .data-row-bar { position: absolute; top: 0; left: 0; height: 100%; }
+    .data-row-bar.amber { background: var(--accent); }
+    .data-row-bar.gold  { background: var(--gold); }
+    .data-row-bar.green { background: var(--green); }
+    .data-row-bar.red   { background: var(--red); opacity: .7; }
+    .data-row-bar.muted { background: var(--muted); opacity: .35; }
+    .data-row-val {
+      font-family: 'IBM Plex Mono', monospace; font-size: .8rem;
+      font-weight: 500; width: 110px; text-align: right;
+    }
+
+    /* Metrics 2x2 */
+    .metrics-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 2.5rem 0;
+    }
+    .metric-cell { background: var(--paper); padding: 24px; }
+    .metric-label {
+      font-family: 'IBM Plex Mono', monospace; font-size: .68rem;
+      text-transform: uppercase; letter-spacing: .14em; color: var(--muted); margin-bottom: 8px;
+    }
+    .metric-value { font-family: 'Playfair Display', serif; font-size: 1.65rem; font-weight: 700; line-height: 1.1; }
+    .metric-value.amber { color: var(--accent); }
+    .metric-value.gold  { color: var(--gold); }
+    .metric-value.green { color: var(--green); }
+    .metric-value.red   { color: var(--red); }
+    .metric-note { font-size: .78rem; color: var(--muted); margin-top: 6px; }
+
+    /* Risk list */
+    .risk-list { margin: 2rem 0; }
+    .risk-item {
+      display: flex; gap: 16px; padding: 16px 0;
+      border-bottom: 1px solid var(--rule); align-items: flex-start;
+    }
+    .risk-item:first-child { border-top: 1px solid var(--rule); }
+    .risk-badge {
+      font-family: 'IBM Plex Mono', monospace; font-size: .62rem;
+      text-transform: uppercase; letter-spacing: .1em;
+      padding: 4px 10px; border-radius: 2px; flex-shrink: 0; margin-top: 2px;
+    }
+    .risk-badge.high { background: #fde8e0; color: var(--red); }
+    .risk-badge.mid  { background: #f5ecd4; color: var(--gold); }
+    .risk-badge.low  { background: #d0ead8; color: var(--green); }
+    .risk-title { font-weight: 600; font-size: .9rem; margin-bottom: 3px; }
+    .risk-desc  { font-size: .82rem; color: var(--muted); line-height: 1.55; }
+
+    .divider { border: none; border-top: 1px solid var(--rule); margin: 3rem 0; }
+
+    .conclusion {
+      background: var(--ink); color: var(--paper); padding: 36px 40px; margin: 3rem 0 0;
+    }
+    .conclusion h3 { color: #c4b078; margin-top: 0; letter-spacing: .06em; font-size: 1rem; text-transform: uppercase; }
+    .conclusion p { color: #ccc; margin-bottom: 1rem; }
+    .conclusion p:last-child { margin-bottom: 0; }
+
+    footer {
+      background: var(--cream); border-top: 1px solid var(--rule);
+      padding: 28px 40px; font-family: 'IBM Plex Mono', monospace;
+      font-size: .72rem; color: var(--muted); text-align: center; letter-spacing: .06em;
+    }
+    footer strong { color: var(--ink); }
+    .footer-nav {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px;
+      margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--rule);
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; transition: color .15s; }
+    .footer-nav a:hover { color: var(--accent); }
+
+    @media (max-width: 640px) {
+      .masthead { padding: 12px 20px; }
+      .hero { padding: 56px 20px 52px; }
+      .stats-bar { padding: 0 20px; }
+      .stats-inner, .scenario-grid { grid-template-columns: 1fr; }
+      .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.07); padding: 16px 0; }
+      .article-wrap { padding: 48px 20px; }
+      .instr-grid, .metrics-grid { grid-template-columns: 1fr; }
+      .data-row-label { width: 130px; font-size: .78rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="masthead">
+  <span class="masthead-logo">kotana.com.ru</span>
+  <span class="masthead-meta">Анализ · Экспорт России · 2026</span>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Анализ · Внешняя торговля · 2026</div>
+    <h1>Экспортная выручка России — 2026: <em>нефтяные качели и ненефтегазовый фундамент</em></h1>
+    <p class="hero-lead">Нефтяная выручка России в 2026 году металась от четырёхлетнего минимума до максимума с весны: Urals подорожал с $40 в январе до $100+ в октябре. На этом фоне почти незаметно вырос второй контур экспорта — ненефтегазовый: агропродукция, металлы и золото, удобрения, уголь, машиностроение. Это уже около 44% выручки. Разбираем, какие отрасли и продукты его формируют, кто растёт, кто теряет и что ждёт экспортёров в 2027 году.</p>
+    <div class="hero-byline">
+      <strong>Редакция kotana.com.ru</strong>
+      <span>·</span>
+      <span>Ноябрь 2026</span>
+      <span>·</span>
+      <span>18 мин чтения</span>
+    </div>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-number">$346,5 млрд</span>
+      <span class="stat-label">Экспорт за январь–сентябрь 2026, +13,7% г/г (ФТС)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">~44%</span>
+      <span class="stat-label">Доля экспорта вне группы минеральных продуктов</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">$123,5 млрд</span>
+      <span class="stat-label">Несырьевой неэнергетический экспорт за 9 месяцев, +7% г/г</span>
+    </div>
+  </div>
+</div>
+
+<main class="article-wrap">
+  <article class="article-inner">
+
+    <p>2026 год стал для российского экспорта годом двух противоположных шоков. Первый — санкционный: американские ограничения против «Роснефти» и «Лукойла», на которые приходится около половины добычи и экспорта нефти в стране, обвалили цену Urals до $35–40 за баррель и расширили дисконт к Brent почти до половины котировки. Второй — ценовой: война вокруг Ирана и перебои в Ормузском проливе, через который идёт около 20% мировых поставок нефти, сделали российское сырьё снова востребованным. В итоге <span class="highlight">экспорт за девять месяцев вырос на 13,7%, до $346,5 млрд</span>, но эта цифра скрывает крайне неровную траекторию. Устойчивую часть выручки дали не нефть и газ, а несырьевые отрасли: агропромышленный комплекс, металлургия, химия и удобрения. Им в этом материале уделено главное внимание.</p>
+
+    <h2>Итоги девяти месяцев: рост на внешней конъюнктуре</h2>
+
+    <p>По данным ФТС, внешнеторговый оборот России в январе–сентябре 2026 года составил $576,2 млрд (+13,9% г/г). Экспорт вырос до $346,5 млрд, импорт — до $229,7 млрд (+14,1%), сальдо торгового баланса — до $116,8 млрд (+13,2%). В методологии платёжного баланса ЦБ товарный экспорт за тот же период оценивается в $355,2 млрд, а прирост экспортной выручки к прошлому году — в <span class="highlight">$51,5 млрд</span>. Импорт съел из этой суммы $33,5 млрд, поэтому сальдо текущего счёта выросло скромнее: до $40,8 млрд против $28,6 млрд годом ранее.</p>
+
+    <p>Главное наблюдение — рост обеспечен ценами, а не объёмами. Брент в третьем квартале был на 40% дороже, чем годом ранее, индекс газовых цен — в 1,5 раза выше. Физические объёмы нефтяного экспорта, напротив, к октябрю были ниже прошлогодних на 570 тыс. баррелей в сутки — в основном за счёт нефтепродуктов, которые пострадали от атак беспилотников на НПЗ и порты.</p>
+
+    <div class="metrics-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Экспорт, январь–сентябрь</div>
+        <div class="metric-value gold">$346,5 млрд</div>
+        <div class="metric-note">+13,7% г/г по данным ФТС. По платёжному балансу ЦБ — $355,2 млрд.</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Импорт, январь–сентябрь</div>
+        <div class="metric-value amber">$229,7 млрд</div>
+        <div class="metric-note">+14,1% г/г. Машины и оборудование — $112,4 млрд (+16,1%).</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Сальдо торгового баланса</div>
+        <div class="metric-value green">$116,8 млрд</div>
+        <div class="metric-note">+13,2% г/г. Экспорт и импорт растут почти синхронно.</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Текущий счёт, январь–сентябрь</div>
+        <div class="metric-value green">$40,8 млрд</div>
+        <div class="metric-note">Против $28,6 млрд годом ранее. Прогноз ЦБ на год — $71 млрд.</div>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <h2>Структура: 56% выручки — минеральные продукты</h2>
+
+    <p>Зависимость экспорта от энергоносителей в 2026 году не снизилась, а выросла: минеральные продукты принесли $194,8 млрд (+14,3% г/г) — около 56% всей выручки. Металлы и изделия из них дали $63,5 млрд, сельскохозяйственная продукция — $31,8 млрд. На все остальные товарные группы — химию и удобрения, машиностроение, лес — приходится около 16% экспорта.</p>
+
+    <div class="data-card">
+      <h4>Структура экспорта России, январь–сентябрь 2026 (ФТС)</h4>
+      <div class="data-rows">
+        <div class="data-row">
+          <span class="data-row-label">Минеральные продукты</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar amber" style="width:100%"></div></div>
+          <span class="data-row-val">$194,8 млрд</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Металлы и изделия</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:33%"></div></div>
+          <span class="data-row-val">$63,5 млрд</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Сельхозпродукция</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:16%"></div></div>
+          <span class="data-row-val">$31,8 млрд</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Прочие товары</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar muted" style="width:29%"></div></div>
+          <span class="data-row-val">$56,4 млрд</span>
+        </div>
+      </div>
+    </div>
+
+    <p>Географически экспорт окончательно стал азиатским: в страны Азии ушло товаров на $277,5 млрд — <span class="highlight">80% всего экспорта</span>. На Европу пришлось $44,5 млрд, причём с европейским направлением Россия торгует уже с отрицательным сальдо (импорт оттуда — $56,2 млрд). Крупнейшими покупателями российской нефти остаются Китай (2,3 млн барр./сутки в октябре) и Индия (2,1 млн барр./сутки).</p>
+
+    <hr class="divider" />
+
+    <h2>Ненефтегазовый экспорт: второй контур выручки</h2>
+
+    <p>Если вычесть из экспорта группу минеральных продуктов (нефть, газ, нефтепродукты, уголь, руды), за девять месяцев 2026 года остаётся <span class="highlight">около $152 млрд — 44% всей выручки</span>. Эта часть экспорта выросла примерно на 13% к прошлому году (расчёт КОТАНА по данным ФТС), почти так же быстро, как сырьевая, но без провалов: ни в одном месяце она не падала вдвое, как нефтяная выручка в феврале.</p>
+
+    <p>Более узкий показатель — несырьевой неэнергетический экспорт (ННЭ), который считают Минпромторг и РЭЦ. В него входит продукция обработки: агро- и пищевая продукция, металлургия, химия, машиностроение, лесопромышленная продукция. В январе–сентябре ННЭ составил <span class="highlight">$123,5 млрд (+7% г/г)</span>, в первом квартале — $37,7 млрд (+8,2%). По итогам 2025 года он достиг $156,8 млрд. При сохранении темпа 2026 год закончится на уровне около $165–170 млрд — более трети товарного экспорта страны.</p>
+
+    <div class="metrics-grid">
+      <div class="metric-cell">
+        <div class="metric-label">ННЭ, январь–сентябрь 2026</div>
+        <div class="metric-value green">$123,5 млрд</div>
+        <div class="metric-note">+7% г/г по данным Минпромторга. Около 36% товарного экспорта.</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Экспорт вне минеральных продуктов</div>
+        <div class="metric-value gold">~$152 млрд</div>
+        <div class="metric-note">Расчёт по ФТС: $346,5 млрд минус $194,8 млрд минеральных продуктов. Рост ~13% г/г.</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">ННЭ по итогам 2025</div>
+        <div class="metric-value amber">$156,8 млрд</div>
+        <div class="metric-note">Оценка КОТАНА на 2026 год — $165–170 млрд.</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Доля дружественных стран в ННЭ</div>
+        <div class="metric-value amber">~85–86%</div>
+        <div class="metric-note">Главные рынки — Китай, Индия, Беларусь, Казахстан, Турция.</div>
+      </div>
+    </div>
+
+    <h3>Разбивка по отраслям</h3>
+
+    <p>Внутри ненефтегазового экспорта 2026 год развёл отрасли по разные стороны. Выиграли те, чьи товары подорожали из-за ближневосточного кризиса или пользуются растущим спросом в Азии и Африке: зерно, масла, удобрения, золото, никель. Проиграли отрасли, которые упираются в торговые барьеры и слабый спрос в Китае, — сталь, лес и машиностроение.</p>
+
+    <div class="instr-grid">
+      <div class="instr-card">
+        <span class="instr-icon">🌾</span>
+        <div class="instr-type">Агропромышленный комплекс</div>
+        <div class="instr-name">Зерно, масла, пищевая продукция</div>
+        <span class="instr-label ok">Лидер роста</span>
+        <div class="instr-yield">$22,4 млрд за I полугодие, +25,9%</div>
+        <div class="instr-desc">Крупнейший драйвер ННЭ. По итогам 2025 года — $41,6 млрд, прогноз РСХБ на 2026 год — $43–44 млрд. Экспорт зерна за полугодие вырос на 69%, до 36,1 млн т. В ФТС-классификации продовольственные товары и сельхозсырьё за 9 месяцев дали $31,8 млрд.</div>
+      </div>
+      <div class="instr-card">
+        <span class="instr-icon">⚙️</span>
+        <div class="instr-type">Металлургия и драгметаллы</div>
+        <div class="instr-name">Золото, никель, алюминий, сталь</div>
+        <span class="instr-label warm">Поддержка цен на золото</span>
+        <div class="instr-yield">$63,5 млрд за 9 месяцев (ФТС)</div>
+        <div class="instr-desc">Вторая по величине статья экспорта после энергоносителей. Россия вывозит около 78% добываемого золота. За 7 месяцев в Гонконг поступило почти 100 т российских слитков — втрое больше, чем годом ранее, при цене золота выше $4 700 за унцию. В I квартале физический экспорт металлов вырос на 3%, до 3,1 млн т: никель +9,7%, сталь −3%, алюминий −6,9%.</div>
+      </div>
+      <div class="instr-card">
+        <span class="instr-icon">🧪</span>
+        <div class="instr-type">Химия и удобрения</div>
+        <div class="instr-name">Азотные, калийные, фосфорные</div>
+        <span class="instr-label ok">Бенефициар Ормуза</span>
+        <div class="instr-yield">$3,6 млрд за I квартал, +16%</div>
+        <div class="instr-desc">Физический экспорт стабилен: 23,2 млн т за полугодие при 45 млн т за весь 2025 год. Рост выручки ценовой: весной карбамид дорожал до $800/т из-за ограничений экспорта из Китая, фосфорные удобрения стоят на 20–30% дороже, чем до эскалации. Калий от Ормузского пролива не зависит и наиболее устойчив.</div>
+      </div>
+      <div class="instr-card">
+        <span class="instr-icon">⛏️</span>
+        <div class="instr-type">Уголь</div>
+        <div class="instr-name">Энергетический и коксующийся</div>
+        <span class="instr-label warm">Восстановление</span>
+        <div class="instr-yield">110,6 млн т за 7 месяцев, +7,2%</div>
+        <div class="instr-desc">Уголь относится к минеральным продуктам, но не к нефтегазу. После тяжёлого 2025 года отгрузки растут: на восточном направлении +6% за 9 месяцев, поставки энергетического угля в Индию за 5 месяцев +16%. Цены в портах Дальнего Востока вышли на годовой максимум.</div>
+      </div>
+      <div class="instr-card">
+        <span class="instr-icon">🚜</span>
+        <div class="instr-type">Машиностроение</div>
+        <div class="instr-name">Техника, оборудование, транспорт</div>
+        <span class="instr-label risk">Стагнация</span>
+        <div class="instr-yield">$16,8 млрд за 8 месяцев</div>
+        <div class="instr-desc">После роста на 28% в 2025 году экспорт машиностроения замедлился: −7,2% за 4 месяца и −1,5% за первое полугодие. Производство растёт, но в основном под внутренний спрос.</div>
+      </div>
+      <div class="instr-card">
+        <span class="instr-icon">🌲</span>
+        <div class="instr-type">Лесопромышленный комплекс</div>
+        <div class="instr-name">Пиломатериалы, целлюлоза, бумага</div>
+        <span class="instr-label risk">Спад</span>
+        <div class="instr-yield">14,4 млн м³ пиломатериалов, −18%</div>
+        <div class="instr-desc">Самый слабый сегмент ННЭ. На Китай приходится почти 60% экспорта пиломатериалов, а китайский строительный рынок сокращает закупки. Лесобумажная продукция в Китай за полугодие — $2,1 млрд. Минпромторг в худшем случае допускает спад производства в отрасли на 20–30% в 2026–2027 годах.</div>
+      </div>
+    </div>
+
+    <h3>Агроэкспорт: продукты и рынки</h3>
+
+    <p>Аграрный экспорт стал главной историей роста 2026 года. Зерно вернулось в лидеры: экспорт пшеницы за полугодие вырос на 73%, кукурузы и ячменя — вдвое. Прогноз экспорта зерна на 2026 год — 50–55 млн т. Масложировая продукция (подсолнечное, рапсовое, соевое масло и шроты) прибавила 17%, до 7,6 млн т. Крупнейшие покупатели масел — Китай (2 млн т), Турция (1,3 млн т) и Индия (0,9 млн т).</p>
+
+    <div class="data-card">
+      <h4>Агроэкспорт России, I полугодие 2026: объём и рост г/г</h4>
+      <div class="data-rows">
+        <div class="data-row">
+          <span class="data-row-label">Пшеница — 21,7 млн т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:73%"></div></div>
+          <span class="data-row-val">+73%</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Кукуруза — 3,1 млн т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:100%"></div></div>
+          <span class="data-row-val">×2</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Ячмень — 2,3 млн т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:100%"></div></div>
+          <span class="data-row-val">×2</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Масложировая — 7,6 млн т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:17%"></div></div>
+          <span class="data-row-val">+17%</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Молочная — 101,6 тыс. т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:8%"></div></div>
+          <span class="data-row-val">+8,3%</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Мясо — ~400 тыс. т</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar red" style="width:14%"></div></div>
+          <span class="data-row-val">−14%</span>
+        </div>
+      </div>
+    </div>
+
+    <p>Главный рынок АПК — Китай: в 2025 году он закупил российской агропродукции на $8 млрд, почти вдвое больше, чем в 2021-м. Далее идут Турция ($3,5 млрд), Египет ($3 млрд), Индия ($2 млрд) и Саудовская Аравия ($1,8 млрд). Быстрее всего растёт Африка: поставки туда за первое полугодие 2026 года увеличились на 40%, до 11 млн т. Экспорт мяса, напротив, сокращается.</p>
+
+    <h3>Почему ненефтегазовый экспорт растёт медленнее, но надёжнее</h3>
+
+    <p>У ненефтегазовых отраслей три преимущества. Во-первых, диверсификация: падение в лесе или стали компенсируется ростом в зерне и удобрениях. Во-вторых, санкционный режим здесь мягче: продовольствие и удобрения исключены из большинства ограничений, а покупателей у пшеницы и карбамида больше, чем у нефти. В-третьих, рост в АПК — физический, он не исчезнет вместе с ценовой премией. Слабые места — логистика (Восточный полигон, порты Азово-Черноморского бассейна), экспортные пошлины и квоты на зерно, а также курс рубля: лесопромышленникам укрепление рубля в начале года уже поставило продажи на грань рентабельности.</p>
+
+    <blockquote>
+      <p>Нефть определяет, каким будет год. Ненефтегазовый экспорт определяет, насколько глубоким может быть падение в плохой год. В 2026 году эта подушка выросла примерно до $150 млрд.</p>
+      <cite>— Оценка КОТАНА</cite>
+    </blockquote>
+
+    <hr class="divider" />
+
+    <h2>Нефть: американская горка длиной в десять месяцев</h2>
+
+    <p>Помесячная выручка от экспорта нефти и нефтепродуктов по оценкам МЭА — лучшая иллюстрация того, насколько внешние события определяют доходы российских экспортёров в 2026 году.</p>
+
+    <h3>Январь–февраль: санкционное дно</h3>
+    <p>Санкции США против «Роснефти» и «Лукойла», введённые осенью 2025 года, заставили покупателей требовать рекордных скидок. В начале января балтийский Urals торговался по $36,7, черноморский — по $34,8 за баррель; средняя цена января составила $40,1. В феврале нефтяная выручка упала до <span class="highlight">$9,5 млрд — минимума за четыре года</span>. Нефтегазовые доходы бюджета в первом квартале сократились на 45% г/г.</p>
+
+    <h3>Март–май: первый ормузский шок</h3>
+    <p>Война вокруг Ирана, начавшаяся в конце февраля, и закрытие Ормузского пролива развернули рынок. Brent к концу марта достиг пика около $118, Индия массово переключилась с ближневосточной нефти на российскую. Средний Urals в марте подскочил до $75,5, выручка — до $19 млрд, то есть вдвое за месяц. В апреле и мае она держалась на уровне $21,5 и $20,8 млрд, превышая прошлогодние значения более чем на $8 млрд в месяц.</p>
+
+    <h3>Июнь–август: передышка после перемирия</h3>
+    <p>Перемирие между Ираном и США 8 апреля постепенно успокоило рынок: к началу июля Brent опустился к $70. Индия сократила закупки российской нефти с 2,66 млн барр./сутки в июле до 1,74 млн в сентябре. Выручка просела до $13,5–13,9 млрд в месяц, Urals в августе стоил $67,1.</p>
+
+    <h3>Сентябрь–октябрь: второй шок</h3>
+    <p>Возобновление ударов по судоходству и энергетической инфраструктуре в Персидском заливе вернуло Brent выше $108. Urals в сентябре в среднем стоил $92,1, в октябре — $101,5. Октябрьская нефтяная выручка достигла <span class="highlight">$21,15 млрд</span> — на $8,3 млрд (+39%) больше, чем годом ранее. Экспорт сырой нефти — 5,33 млн барр./сутки, добыча восстановилась до 8,7 млн барр./сутки.</p>
+
+    <div class="data-card">
+      <h4>Выручка от экспорта нефти и нефтепродуктов, 2026, $ млрд (оценки МЭА)</h4>
+      <div class="data-rows">
+        <div class="data-row">
+          <span class="data-row-label">Январь</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar red" style="width:51%"></div></div>
+          <span class="data-row-val">~11,0</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Февраль</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar red" style="width:44%"></div></div>
+          <span class="data-row-val">9,5</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Март</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:88%"></div></div>
+          <span class="data-row-val">19,0</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Апрель</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:100%"></div></div>
+          <span class="data-row-val">~21,5</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Май</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:97%"></div></div>
+          <span class="data-row-val">20,8</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Июнь</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:73%"></div></div>
+          <span class="data-row-val">15,8</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Июль</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar muted" style="width:63%"></div></div>
+          <span class="data-row-val">~13,5</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Август</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar muted" style="width:65%"></div></div>
+          <span class="data-row-val">13,9</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Сентябрь</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar gold" style="width:82%"></div></div>
+          <span class="data-row-val">17,7</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row-label">Октябрь</span>
+          <div class="data-row-bar-wrap"><div class="data-row-bar green" style="width:98%"></div></div>
+          <span class="data-row-val">21,15</span>
+        </div>
+      </div>
+    </div>
+
+    <blockquote>
+      <p>Разница между худшим и лучшим месяцем года — более чем вдвое. Ни один бюджетный или корпоративный план не может опираться на такую выручку как на базу: это рента, а не тренд.</p>
+      <cite>— Оценка КОТАНА</cite>
+    </blockquote>
+
+    <hr class="divider" />
+
+    <h2>Газ: тихий рост СПГ и восточного трубопровода</h2>
+
+    <p>На фоне нефтяных качелей газовый экспорт рос ровнее. По данным LSEG и Kpler, за январь–октябрь Россия отгрузила около 28,7 млн тонн СПГ (+13–14% г/г), а в октябре был поставлен рекорд — 3,42 млн тонн за месяц. Главный драйвер — Китай: закупки российского СПГ выросли на 47%, до 8,8 млн тонн, и обеспечили около 84% чистого прироста. Перебои с поставками катарского СПГ через Ормузский пролив сделали российские поставки для азиатских покупателей заметно ценнее.</p>
+
+    <p>Трубопроводный экспорт в Китай по «Силе Сибири» за десять месяцев оценивается примерно в 33 млрд куб. м, стоимость поставок — <span class="highlight">$8,34 млрд (+6,1% г/г)</span>. Рост в деньгах здесь ограничен формулой цены с лагом к нефтяной корзине: основной эффект от осеннего подорожания нефти проявится в контрактных ценах в первой половине 2027 года.</p>
+
+    <hr class="divider" />
+
+    <h2>Бюджет: рекорд октября не спасает год</h2>
+
+    <p>Высокая экспортная выручка дошла до бюджета с задержкой и не в полном объёме. В октябре нефтегазовые доходы (НГД) составили <span class="highlight">971 млрд рублей</span> — максимум года, вдвое больше сентябрьских 452 млрд. Однако за январь–октябрь НГД — 6,44 трлн рублей, на 14% меньше, чем годом ранее. Слабый первый квартал выбил из годового плана слишком много: Минфин снизил прогноз НГД на 2026 год на 1,34 трлн, до 7,58 трлн рублей.</p>
+
+    <p>Парадокс в том, что средняя цена Urals за десять месяцев — $72,7 — существенно выше бюджетной предпосылки ($59–61 за баррель). Объяснение — в структуре года: налоги платятся с лагом, бюджетное правило изымает сверхдоходы в ФНБ, а значительная часть выручки пришлась на демпфер для нефтепереработчиков (350–390 млрд рублей в месяц осенью). Покупки валюты по бюджетному правилу в ноябре–декабре выросли до 15,6 млрд рублей в день.</p>
+
+    <hr class="divider" />
+
+    <h2>Рубль: почему выручка не сделала его крепче</h2>
+
+    <p>Классическая логика «дорогая нефть — крепкий рубль» в 2026 году работала слабо. На 16 ноября доллар стоил 82,15 рубля — заметно слабее бюджетных 79,5. Причин три. Во-первых, импорт растёт почти теми же темпами, что и экспорт (+14,1% против +13,7%), и съедает две трети прироста валютной выручки. Во-вторых, Минфин стерилизует нефтяные сверхдоходы, покупая юань на рынке. В-третьих, рынок не верит в устойчивость ценового шока: экспортёры не спешат продавать валюту по текущему курсу, ожидая разворота нефти после стабилизации на Ближнем Востоке.</p>
+
+    <p>Консенсус аналитиков — умеренное ослабление: Альфа-банк ждёт 85 рублей за доллар к концу 2026 года. Для экспортёров это хорошая новость — рублёвая маржа защищена даже при откате цен, — но для импортёров и компаний с валютным долгом курс остаётся ключевым риском.</p>
+
+    <hr class="divider" />
+
+    <h2>Сценарии на 2027 год</h2>
+
+    <p>ЦБ ждёт по итогам 2026 года товарный экспорт на уровне $499 млрд, импорт — $349 млрд, профицит текущего счёта — $71 млрд. Это означает, что на четвёртый квартал заложено около $144 млрд экспорта — максимум за год, полностью опирающийся на цены выше $90. Ноябрьское снижение котировок после сигналов Вашингтона о сокращении военной поддержки Израиля показывает, насколько этот прогноз уязвим. На 2027 год мы видим три сценария.</p>
+
+    <div class="scenario-grid">
+      <div class="sc-card">
+        <div class="sc-label">Базовый сценарий</div>
+        <div class="sc-title">Нормализация с премией</div>
+        <div class="sc-value base">$440–480 млрд</div>
+        <div class="sc-source">Urals $60–70, оценка КОТАНА</div>
+        <div class="sc-desc">Судоходство через Ормуз постепенно восстанавливается, Brent возвращается к $75–85. Дисконт Urals остаётся широким из-за санкций. Газ и СПГ поддерживают выручку за счёт лага в контрактных ценах и роста поставок в Китай. Экспорт снижается, но остаётся выше уровня 2025 года.</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-label">Оптимистичный</div>
+        <div class="sc-title">Затяжной кризис в Заливе</div>
+        <div class="sc-value bull">$520–560 млрд</div>
+        <div class="sc-source">Urals $85–100+, оценка КОТАНА</div>
+        <div class="sc-desc">Конфликт вокруг Ирана тлеет, пролив работает с перебоями. Азиатские покупатели держат российскую нефть в приоритете, дисконт сужается. Риск — ужесточение вторичных санкций против покупателей и давление на Индию.</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-label">Консервативный</div>
+        <div class="sc-title">Возврат к санкционному дну</div>
+        <div class="sc-value bear">$380–420 млрд</div>
+        <div class="sc-source">Urals $40–50, оценка КОТАНА</div>
+        <div class="sc-desc">Мир на Ближнем Востоке плюс профицит нефти на рынке и рост добычи ОПЕК+. Дисконт к Brent возвращается к $20–25. Сценарий января–февраля 2026 года повторяется на годовом горизонте: НГД падают, ФНБ расходуется, рубль слабеет.</div>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <h2>Риски для экспортёров</h2>
+
+    <div class="risk-list">
+      <div class="risk-item">
+        <div class="risk-badge high">Высокий</div>
+        <div>
+          <div class="risk-title">Разворот цен после деэскалации</div>
+          <div class="risk-desc">Вся прибавка выручки 2026 года — ценовая. Пример июня–июля показал: после перемирия выручка за два месяца падает на треть. Устойчивый мир в Заливе быстро вернёт Brent к $70 и ниже.</div>
+        </div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-badge high">Высокий</div>
+        <div>
+          <div class="risk-title">Санкции и вторичные ограничения</div>
+          <div class="risk-desc">Санкции против крупнейших нефтяных компаний уже показали, что способны срезать цену Urals на 40% за квартал. Ужесточение мер против покупателей в Индии, Китае и Турции, а также против танкерного флота — главный риск для объёмов.</div>
+        </div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-badge mid">Средний</div>
+        <div>
+          <div class="risk-title">Атаки на инфраструктуру</div>
+          <div class="risk-desc">Удары беспилотников по НПЗ и портам сократили экспорт нефтепродуктов на 790 тыс. барр./сутки г/г. Это переводит структуру экспорта в сторону сырой нефти с меньшей добавленной стоимостью.</div>
+        </div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-badge mid">Средний</div>
+        <div>
+          <div class="risk-title">Платёжная инфраструктура и концентрация на Азии</div>
+          <div class="risk-desc">80% экспорта идёт в Азию, расчёты — преимущественно в юанях, рупиях и через посредников. Удлинение платёжных цепочек повышает стоимость репатриации выручки и создаёт кассовые разрывы.</div>
+        </div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-badge low">Управляемый</div>
+        <div>
+          <div class="risk-title">Курсовая волатильность</div>
+          <div class="risk-desc">Умеренное ослабление рубля поддерживает рублёвую выручку экспортёров. Риск управляем при наличии хеджирования и сбалансированной валютной структуры долга.</div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <h2>Что это значит для бизнеса и инвесторов</h2>
+
+    <h3>Экспортёры сырья</h3>
+    <p>Окно высоких цен осенью 2026 года — время сокращать долг и формировать ликвидность, а не наращивать капзатраты под цену $90+. Финансовые модели проектов стоит строить на Urals $55–60 с отдельным стрессом на $40.</p>
+
+    <h3>Несырьевые экспортёры</h3>
+    <p>Сильнее всего позиции у агроэкспортёров (зерно, масложировая продукция) и производителей удобрений: спрос в Азии, Африке и на Ближнем Востоке растёт, а перебои в Ормузском проливе ослабили конкурентов из Персидского залива. Сталь, лес и машиностроение упираются в торговые барьеры, слабый спрос в Китае и логистику. Им нужны новые рынки сбыта и дешёвое экспортное финансирование. Общие задачи для всех несырьевых экспортёров — диверсификация платёжных каналов, работа с азиатскими банками-корреспондентами и инструменты поддержки экспорта (РЭЦ, ЭКСАР).</p>
+
+    <h3>Инвесторы</h3>
+    <p>Рынок не закладывает ближневосточную премию в долгосрочные оценки нефтяных компаний — и, на наш взгляд, правильно. Интереснее выглядят истории с устойчивым физическим ростом объёмов: агроэкспорт и зерновая логистика, производители удобрений, СПГ на восточном направлении, газовые поставки в Китай.</p>
+
+    <div class="conclusion">
+      <h3>Вывод: рекордная выручка на временном фундаменте</h3>
+      <p>Экспортная выручка России в 2026 году, скорее всего, выйдет на уровень около $500 млрд — заметно выше прошлогоднего. Но это результат не структурных изменений, а двух внешних шоков, один из которых обнулил другой. Без войны вокруг Ирана год прошёл бы по сценарию января–февраля: Urals $40, четырёхлетний минимум нефтяной выручки и глубокое падение нефтегазовых доходов.</p>
+      <p>Устойчивая часть экспорта — ненефтегазовая. За девять месяцев несырьевой неэнергетический экспорт принёс $123,5 млрд (+7%), а вся выручка вне группы минеральных продуктов — около $152 млрд, или 44% экспорта. Агроэкспорт растёт на четверть, удобрения — двузначными темпами в деньгах, золото и никель поддержаны спросом и ценами. Слабые звенья — сталь, лес и машиностроение. Объёмы нефтяного экспорта ограничены санкциями и атаками на инфраструктуру, поэтому нефтяная выручка определяется ценой и дисконтом, на которые Россия почти не влияет.</p>
+      <p>Для компаний и инвесторов главный вывод 2026 года — планировать от консервативного сценария и использовать ценовые окна для укрепления баланса. Команда КОТАНА помогает экспортёрам выстраивать финансовые модели с учётом санкционных и ценовых стрессов, структурировать финансирование и искать стратегических партнёров на азиатских рынках.</p>
+    </div>
+
+  </article>
+</main>
+
+<footer>
+  <nav class="footer-nav" aria-label="Разделы сайта">
+    <a href="/">Главная</a>
+    <a href="/#about">О нас</a>
+    <a href="/#services">Услуги</a>
+    <a href="/#markets">Рынки</a>
+    <a href="/ru/investment-map">Карта инвестиций</a>
+    <a href="/partners">Услуги партнёров</a>
+    <a href="/#blog">Блог</a>
+    <a href="/#contact">Контакты</a>
+  </nav>
+  <strong>kotana.com.ru</strong> &nbsp;·&nbsp; Экспортная выручка России · 2026 &nbsp;·&nbsp; Источники: ФТС России, Банк России, Минфин России, Минпромторг России, РЭЦ, Агроэкспорт, РСХБ, РАПУ, МЭА (IEA), LSEG, Kpler, ГТУ КНР, Интерфакс, Российская газета, Ведомости
+</footer>
+
+</body>
+</html>

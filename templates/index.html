@@ -425,6 +425,18 @@
         <h2 class="section-heading">Аналитика</h2>
         {% endif %}
         <div class="blog-grid">
+            <a href="/blog/russia-export-revenue-2026" class="blog-card">
+                <span class="blog-tag">{{ 'Analytics' if lang == 'en' else 'Аналитика' }}</span>
+                {% if lang == 'en' %}
+                <h3>Russia's Export Revenue 2026: Oil Swings and a Non-Oil Foundation</h3>
+                <p>Oil revenue swung twofold as Urals went from $40 to over $100, while non-oil exports quietly reached about 44% of the total. Non-commodity exports hit $123.5 billion in nine months (+7%), agri-food grew 26% and fertilizers 16%, while steel, timber and machinery lost ground. A breakdown by sector and product, plus scenarios for 2027.</p>
+                {% else %}
+                <h3>Экспортная выручка России — 2026: нефтяные качели и ненефтегазовый фундамент</h3>
+                <p>Нефтяная выручка колебалась вдвое вслед за Urals ($40 → $100+), а ненефтегазовый экспорт почти незаметно дорос до 44% выручки. Несырьевой экспорт за 9 месяцев — $123,5 млрд (+7%): АПК +26%, удобрения +16%, а сталь, лес и машиностроение теряют позиции. Разбивка по отраслям и продуктам и сценарии на 2027 год.</p>
+                {% endif %}
+                <span class="blog-read">{{ 'Read' if lang == 'en' else 'Читать' }} →</span>
+            </a>
+
             <a href="/blog/russia-outbound-investment-2025-2026" class="blog-card">
                 <span class="blog-tag">{{ 'Analytics' if lang == 'en' else 'Аналитика' }}</span>
                 {% if lang == 'en' %}
