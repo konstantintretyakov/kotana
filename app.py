@@ -22,6 +22,54 @@ def partners():
     return render_template("partners.html")
 
 
+def render_case(page, lang):
+    ru_url = "/cases" if page == "index" else f"/cases/{page}"
+    prefix = "cases/en/" if lang == "en" else "cases/"
+    return render_template(f"{prefix}{page}.html", lang=lang, ru_url=ru_url, en_url="/en" + ru_url)
+
+
+@app.route("/cases", defaults={"lang": "ru"})
+@app.route("/en/cases", defaults={"lang": "en"})
+def cases(lang):
+    return render_case("index", lang)
+
+
+@app.route("/cases/sale", defaults={"lang": "ru"})
+@app.route("/en/cases/sale", defaults={"lang": "en"})
+def cases_sale(lang):
+    return render_case("sale", lang)
+
+
+@app.route("/cases/acquisition", defaults={"lang": "ru"})
+@app.route("/en/cases/acquisition", defaults={"lang": "en"})
+def cases_acquisition(lang):
+    return render_case("acquisition", lang)
+
+
+@app.route("/cases/structure", defaults={"lang": "ru"})
+@app.route("/en/cases/structure", defaults={"lang": "en"})
+def cases_structure(lang):
+    return render_case("structure", lang)
+
+
+@app.route("/cases/financing", defaults={"lang": "ru"})
+@app.route("/en/cases/financing", defaults={"lang": "en"})
+def cases_financing(lang):
+    return render_case("financing", lang)
+
+
+@app.route("/cases/special", defaults={"lang": "ru"})
+@app.route("/en/cases/special", defaults={"lang": "en"})
+def cases_special(lang):
+    return render_case("special", lang)
+
+
+@app.route("/cases/real-estate", defaults={"lang": "ru"})
+@app.route("/en/cases/real-estate", defaults={"lang": "en"})
+def cases_real_estate(lang):
+    return render_case("real-estate", lang)
+
+
 @app.route("/blog/ma-market-2025")
 def blog_ma_market_2025():
     return render_template("blog/ma-market-2025.html")
@@ -230,6 +278,104 @@ def sitemap():
         <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/"/>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/sale</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/sale"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/sale"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/sale</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/sale"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/sale"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/acquisition</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/acquisition"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/acquisition"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/acquisition</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/acquisition"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/acquisition"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/structure</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/structure"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/structure"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/structure</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/structure"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/structure"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/financing</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/financing"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/financing"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/financing</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/financing"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/financing"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/special</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/special"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/special"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/special</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/special"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/special"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/cases/real-estate</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/real-estate"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/real-estate"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>{SITE_URL}/en/cases/real-estate</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="{SITE_URL}/cases/real-estate"/>
+        <xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/en/cases/real-estate"/>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>{SITE_URL}/blog/ma-market-2025</loc>
